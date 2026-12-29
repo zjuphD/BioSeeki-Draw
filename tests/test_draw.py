@@ -151,3 +151,18 @@ def test_compatibility(workspace):
     assert dsh.count("id: other")==1
     wb = pair._workbuddy('{"mcpServers":{"genecode":{"type":"http"}}}',"python",[],port=19091,token="example")
     assert json.loads(wb)["mcpServers"]["genecode"]=={"type":"http"}
+
+
+def test_json_reads_have_explicit_encoding(workspace, monkeypatch):
+    """Guard against cp1252 / GBK falling back to the Windows user locale."""
+    read = Path.read_text
+
+    def checked(path, *args, **kwargs):
+        if path.suffix == ".json":
+            assert (args and args[0]) or kwargs.get("encoding"), path.name
+        return read(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", checked)
+    job = workspace.ingest(EXAMPLE.replace(b"Initial", "中英文标签".encode()), "测试.svg")
+    assert job["texts"] == 6
+    assert workspace.item(job["key"])["name"] == "测试.svg"

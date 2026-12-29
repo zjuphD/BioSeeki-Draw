@@ -94,7 +94,7 @@ def reload_login_item(path, previous, new, domain, active, port, data):
     backup = Path(tempfile.mkdtemp(prefix="login-backup-", dir=data)) / path.name
     _write(backup, previous)
     print("Login item backup", backup)
-    if path.is_symlink() or path.read_text() != previous:
+    if path.is_symlink() or path.read_text(encoding="utf-8") != previous:
         raise RuntimeError("The login service was edited during installation.")
     if active:
         subprocess.run(["/bin/launchctl", "bootout", target], check=True)
@@ -129,7 +129,7 @@ def main() -> None:
     plist = plistlib.dumps(launch_config(project, data, port)).decode("utf-8")
     if path.is_symlink():
         parser.error("Refusing to replace a linked login item.")
-    previous = path.read_text() if path.exists() else None
+    previous = path.read_text(encoding="utf-8") if path.exists() else None
     upgrading = previous is not None and previous != plist
     if upgrading and not managed_upgrade(previous, plist):
         parser.error(f"A different login item exists. Review before replacing {path}.")

@@ -146,7 +146,7 @@ def check(archive):
         base = home / ".local/share/bioseeki_draw"
         state = base / "paired"
         setup()
-        assert not base.exists() and not project.exists() and json.loads(config.read_text()) == existing
+        assert not base.exists() and not project.exists() and json.loads(config.read_text(encoding="utf-8")) == existing
         assert not startup.exists(), "Lookup or preview created the Startup folder"
         with test_service(kit, env, setup=[*command, "--install"]):
             running = json.loads(config.read_text(encoding="utf-8"))["mcpServers"]["bioseeki_draw"]

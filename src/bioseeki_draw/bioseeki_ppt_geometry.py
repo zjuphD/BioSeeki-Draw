@@ -108,7 +108,7 @@ def group_tonal_layers(file, svg_file, cache_file, canvas=None):
               and all(n.tag == ns+"path" and n.get("id") for n in g)]
     if not groups:
         return []
-    atoms = json.loads(cache_file.read_text())["atoms"]
+    atoms = json.loads(cache_file.read_text(encoding="utf-8"))["atoms"]
     paint = {a["sourceId"]:[a["objectName"]+f"_PAINT_{k:03d}" for k in range(len(a["paintParts"]))]
              for a in atoms if a["kind"] == "path"}
     prs = Presentation(file)
@@ -173,7 +173,7 @@ def finish_pptx(file, svg_file, cache_file, labels=(), canvas=None):
     collect(svg)
     if not presets:
         return []
-    cache = json.loads(cache_file.read_text())
+    cache = json.loads(cache_file.read_text(encoding="utf-8"))
     names = {atom["objectName"]+"_PAINT_000":presets[atom["sourceId"]]
              for atom in cache["atoms"] if atom["sourceId"] in presets and len(atom.get("paintParts",[])) == 1}
     prs = Presentation(file)

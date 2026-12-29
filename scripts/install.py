@@ -22,7 +22,7 @@ def prepare(runtime: Path, wheel: Path, digest: str) -> Path:
     if runtime.is_symlink():
         raise SystemExit("Refusing a symlink for the private Python environment.")
     if runtime.exists():
-        if not marker.is_file() or marker.read_text().strip() != digest or not python.is_file():
+        if not marker.is_file() or marker.read_text(encoding="utf-8").strip() != digest or not python.is_file():
             raise SystemExit(f"Environment already exists but is not this release. Review {runtime}")
         return python
 
@@ -38,7 +38,7 @@ def prepare(runtime: Path, wheel: Path, digest: str) -> Path:
         else:
             run(sys.executable, "-I", "-m", "venv", runtime)
             run(python, "-I", "-m", "pip", "install", "--disable-pip-version-check", wheel)
-        marker.write_text(digest + "\n")
+        marker.write_text(digest + "\n", encoding="ascii")
     except BaseException:
         # Only remove the directory this invocation just created.
         shutil.rmtree(runtime, ignore_errors=True)

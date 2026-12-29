@@ -87,7 +87,7 @@ def ocr_runtime():
 
 
 def engine_integrity():
-    manifest = json.loads((ENGINE / "upstream.json").read_text())
+    manifest = json.loads((ENGINE / "upstream.json").read_text(encoding="utf-8"))
     for name, expected in manifest["files"].items():
         if sha(ENGINE / name) != expected:
             raise ValueError(f"Pinned export engine changed: {name}")
@@ -973,7 +973,7 @@ def convert(image_path, output_root, *, text_mode="auto", labels_file=None, nati
         ocr = ocr_runtime()
         if text_mode != "outlines":
             if labels_file:
-                raw = json.loads(Path(labels_file).read_text())
+                raw = json.loads(Path(labels_file).read_text(encoding="utf-8"))
                 if raw.get("source_sha256") != sha(source_png) or raw.get("canvas") != {"width": width, "height": height}:
                     raise ValueError("OCR labels belong to a different source image or coordinate canvas")
                 write_json(owned(job, "ocr.json"), raw)
@@ -987,7 +987,7 @@ def convert(image_path, output_root, *, text_mode="auto", labels_file=None, nati
                     raw = {"lines": []}
                     notes.append("本地 OCR 未通过；文字保留为矢量轮廓，不能直接改字。")
                 else:
-                    raw = json.loads(owned(job, "ocr.json").read_text())
+                    raw = json.loads(owned(job, "ocr.json").read_text(encoding="utf-8"))
             else:
                 if text_mode == "editable":
                     raise RuntimeError("Local OCR is unavailable; reinstall BioSeeki Draw or explicitly select outlines mode")
@@ -1153,7 +1153,7 @@ def fit_vector_textboxes(file, cache_file):
     from PIL import ImageFont
     from pptx import Presentation
     from pptx.util import Emu
-    cache = json.loads(Path(cache_file).read_text())
+    cache = json.loads(Path(cache_file).read_text(encoding="utf-8"))
     atoms = {a["objectName"]: a["text"] for a in cache["atoms"] if a["kind"] == "text"}
     prs = Presentation(file)
     adjusted = []
