@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob: data:; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>BioSeeki Draw</title><style>/*style.css*/</style></head>
+<body>
+<header>
+  <div class="logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2e60db"/><path d="m7 21 9-5 9 5-9 5Z" fill="#abc8ff"/><path d="m7 16 9-5 9 5-9 5Z" fill="#d2e2ff"/><path d="m7 11 9-5 9 5-9 5Z" fill="white"/></svg>BioSeeki <b>Draw</b></div>
+  <span class="space"></span>
+  <button id="recent" data-icon="history" data-i="history"></button>
+  <label class="locale"><span data-icon="globe"></span><select id="lang" aria-label="Language · 语言"><option value="system" data-i="auto"></option><option value="zh">中文</option><option value="en">English</option></select></label>
+</header>
+<input hidden id="file" type="file" accept=".svg,.png,.jpg,.jpeg,.webp" multiple>
+<main id="home">
+  <section id="drop">
+    <div class="ghost" data-icon="upload"></div>
+    <h1 data-i="start"></h1>
+    <p data-i="formats"></p>
+    <div class="row"><button id="upload" data-icon="folder" class="primary" data-i="open"></button>
+    <button id="new" class="border" data-icon="plus" data-i="new"></button></div>
+    <small data-i="drop"></small>
+  </section>
+  <section class="example">
+    <div class="line"><strong data-i="example"></strong><span class="space"></span><button id="demo" class="link" data-i="try"></button></div>
+    <button id="preview" aria-label="Diffusion · 示例图"><span><!--sample--></span></button>
+  </section>
+</main>
+<main id="editor" hidden>
+  <nav class="line">
+    <button id="add" data-icon="folder" data-i="open"></button>
+    <strong id="title"></strong><span id="modified" hidden>●</span><span class="space"></span>
+    <button id="compose" data-icon="grid" data-i="compose"></button>
+    <button id="pin" data-icon="quote" class="link" data-i="pin"></button>
+  </nav>
+  <div class="toolrow">
+    <button id="undo" data-icon="undo" data-title="undo"></button>
+    <button id="redo" data-icon="redo" data-title="redo"></button>
+    <i></i>
+    <button id="text" data-icon="text" data-title="text"></button>
+    <button id="circle" data-icon="circle" data-title="circle"></button>
+    <button id="rect" data-icon="rect" data-title="rect"></button>
+    <button id="arrow" data-icon="arrow" data-title="arrow"></button>
+    <i></i>
+    <button id="minus" data-icon="minus" data-title="smaller"></button>
+    <button id="zoom" data-title="fit">100%</button>
+    <button id="plus" data-icon="plus" data-title="larger"></button>
+    <span class="space"></span>
+    <button id="compare" data-icon="compare" data-i="original" hidden></button>
+    <button id="replay" data-icon="play" data-i="replay"></button>
+  </div>
+  <section id="stage"><div id="paper"></div><div id="player" hidden></div><img id="source" alt="" hidden></section>
+  <div id="properties" hidden>
+    <input id="content" type="text" maxlength="400" data-title="content">
+    <input id="color" type="color" data-title="color">
+    <button id="trash" data-icon="trash" data-title="trash"></button>
+    <button id="done" class="link" data-i="done"></button>
+  </div>
+  <div id="details"><span id="counts"></span><button data-i="labels" id="labels" class="link"></button></div>
+  <p id="warning" data-i="warning" hidden></p>
+  <section class="export"><button id="save" class="border" data-icon="check" data-i="save"></button><span class="space"></span>
+    <button id="svg" class="border">SVG</button><button id="png" class="border">PNG</button>
+    <button id="pptx" class="primary" data-icon="download" data-i="pptx"></button>
+  </section>
+</main>
+<footer><span id="offline" data-icon="shield" data-i="local"></span><span class="space"></span><label><input type="checkbox" id="ocr" checked> <span data-i="ocr"></span></label></footer>
+<div id="notice" role="status" hidden><span></span><button id="dismiss" data-icon="close" data-title="close"></button></div>
+<dialog id="modal"><div class="line"><h2></h2><span class="space"></span><button id="close" data-icon="close" data-title="close"></button></div><div id="list"></div><div id="actions"></div></dialog>
+<div id="busy" hidden role="status"><div></div><span></span></div>
+<script type="module">
+/*replay.js*/
+/*app.js*/
+</script></body></html>

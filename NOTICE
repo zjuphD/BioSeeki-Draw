@@ -1,0 +1,19 @@
+BioSeeki Draw
+Copyright 2026 BioSeeki Draw contributors
+
+Original work and BioSeeki components in this distribution are provided
+under the Apache License 2.0. The independent drawing, local OCR and
+playback modules are adapted from BioSeeki. No proprietary account,
+billing or cloud image generation client is included.
+
+The installer, language preferences, desktop adapters, and related tests
+are modified from GeneCode 0.3.0, https://github.com/zjuphD/GeneCode
+Copyright 2026 BioSeeki / GeneCode Contributors. Apache License 2.0.
+The sequence editor and molecular design tools are not included.
+
+The PP-OCRv5 mobile detector and recognizer are distributed as ONNX files.
+See licenses/Models.txt for provenance and checksums and LICENSE for terms.
+The Cell_su7 export scripts are unmodified MIT components. See the engine
+directory, its NOTICE, and licenses/cell_su7.txt. See licenses/Image2PPT.txt
+for the upstream MIT notice retained from the local conversion integration.
+Each third-party component retains its own terms.

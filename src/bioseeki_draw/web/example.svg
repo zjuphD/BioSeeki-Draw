@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 524" width="960" height="524" font-family="Arial" fill="#152a46">
+<rect x="0" y="0" width="960" height="524" fill="#ffffff"/>
+<text x="44" y="60" fill="#152a46" font-size="31" font-weight="bold" text-anchor="start">A</text>
+<text x="90" y="60" fill="#152a46" font-size="28" font-weight="bold" text-anchor="start">Particle diffusion</text>
+<text x="912" y="59" fill="#697d97" font-size="16" font-weight="normal" text-anchor="end">SCHEMATIC</text>
+<line x1="44" y1="86" x2="916" y2="86" stroke="#dce4ee" stroke-width="2"/>
+<circle cx="175" cy="269" r="122" fill="#f2f7ff" stroke="#90acda" stroke-width="2"/>
+<circle cx="182.23" cy="269.0" r="6.4" fill="#ef835d"/>
+<circle cx="167.03" cy="276.3" r="6.4" fill="#2965bb"/>
+<circle cx="176.2" cy="255.37" r="6.4" fill="#2965bb"/>
+<circle cx="184.83" cy="281.83" r="6.4" fill="#ef835d"/>
+<circle cx="156.89" cy="265.8" r="6.4" fill="#2965bb"/>
+<circle cx="192.25" cy="258.03" r="6.4" fill="#2965bb"/>
+<circle cx="169.2" cy="290.59" r="6.4" fill="#ef835d"/>
+<circle cx="163.87" cy="247.56" r="6.4" fill="#2965bb"/>
+<circle cx="199.3" cy="277.87" r="6.4" fill="#2965bb"/>
+<circle cx="149.58" cy="279.49" r="6.4" fill="#ef835d"/>
+<circle cx="187.32" cy="242.68" r="6.4" fill="#2965bb"/>
+<circle cx="184.15" cy="298.16" r="6.4" fill="#2965bb"/>
+<circle cx="147.3" cy="252.95" r="6.4" fill="#ef835d"/>
+<circle cx="207.64" cy="261.82" r="6.4" fill="#2965bb"/>
+<circle cx="154.99" cy="297.46" r="6.4" fill="#2965bb"/>
+<circle cx="170.36" cy="233.19" r="6.4" fill="#ef835d"/>
+<circle cx="203.6" cy="293.11" r="6.4" fill="#2965bb"/>
+<circle cx="136.37" cy="270.6" r="6.4" fill="#2965bb"/>
+<circle cx="203.28" cy="240.86" r="6.4" fill="#ef835d"/>
+<circle cx="173.1" cy="310.06" r="6.4" fill="#2965bb"/>
+<circle cx="147.91" cy="236.54" r="6.4" fill="#2965bb"/>
+<circle cx="218.05" cy="274.79" r="6.4" fill="#ef835d"/>
+<circle cx="138.41" cy="294.46" r="6.4" fill="#2965bb"/>
+<circle cx="185.03" cy="224.43" r="6.4" fill="#2965bb"/>
+<circle cx="198.26" cy="309.59" r="6.4" fill="#ef835d"/>
+<circle cx="129.41" cy="254.45" r="6.4" fill="#2965bb"/>
+<circle cx="219.41" cy="248.48" r="6.4" fill="#2965bb"/>
+<circle cx="155.71" cy="315.09" r="6.4" fill="#ef835d"/>
+<circle cx="157.74" cy="221.02" r="6.4" fill="#2965bb"/>
+<circle cx="221.03" cy="293.19" r="6.4" fill="#2965bb"/>
+<text x="175" y="439" fill="#152a46" font-size="23" font-weight="normal" text-anchor="middle">Initial</text>
+<path d="M307 269h40m-10 -9l10 9 -10 9" stroke="#667c9f" stroke-width="3" fill="none"/>
+<circle cx="480" cy="269" r="122" fill="#f2f7ff" stroke="#90acda" stroke-width="2"/>
+<circle cx="491.14" cy="270.68" r="6.4" fill="#ef835d"/>
+<circle cx="466.02" cy="278.39" r="6.4" fill="#2965bb"/>
+<circle cx="485.01" cy="248.29" r="6.4" fill="#2965bb"/>
+<circle cx="492.16" cy="291.04" r="6.4" fill="#ef835d"/>
+<circle cx="452.85" cy="259.85" r="6.4" fill="#2965bb"/>
+<circle cx="509.12" cy="256.11" r="6.4" fill="#2965bb"/>
+<circle cx="466.03" cy="300.9" r="6.4" fill="#ef835d"/>
+<circle cx="467.84" cy="233.39" r="6.4" fill="#2965bb"/>
+<circle cx="515.36" cy="288.32" r="6.4" fill="#2965bb"/>
+<circle cx="438.41" cy="279.24" r="6.4" fill="#ef835d"/>
+<circle cx="505.1" cy="231.33" r="6.4" fill="#2965bb"/>
+<circle cx="487.3" cy="316.04" r="6.4" fill="#2965bb"/>
+<circle cx="441.07" cy="237.83" r="6.4" fill="#ef835d"/>
+<circle cx="531.95" cy="265.55" r="6.4" fill="#2965bb"/>
+<circle cx="442.56" cy="308.17" r="6.4" fill="#2965bb"/>
+<circle cx="481.19" cy="212.76" r="6.4" fill="#ef835d"/>
+<circle cx="518.44" cy="312.79" r="6.4" fill="#2965bb"/>
+<circle cx="420.13" cy="262.47" r="6.4" fill="#2965bb"/>
+<circle cx="530.11" cy="232.24" r="6.4" fill="#ef835d"/>
+<circle cx="467.52" cy="331.8" r="6.4" fill="#2965bb"/>
+<circle cx="445.83" cy="212.69" r="6.4" fill="#2965bb"/>
+<circle cx="544.96" cy="287.94" r="6.4" fill="#ef835d"/>
+<circle cx="417.72" cy="299.69" r="6.4" fill="#2965bb"/>
+<circle cx="505.82" cy="202.68" r="6.4" fill="#2965bb"/>
+<circle cx="506.38" cy="336.93" r="6.4" fill="#ef835d"/>
+<circle cx="413.16" cy="235.98" r="6.4" fill="#2965bb"/>
+<circle cx="553.17" cy="247.74" r="6.4" fill="#2965bb"/>
+<circle cx="439.56" cy="335.49" r="6.4" fill="#ef835d"/>
+<circle cx="464.59" cy="191.09" r="6.4" fill="#2965bb"/>
+<circle cx="545.26" cy="316.98" r="6.4" fill="#2965bb"/>
+<text x="480" y="439" fill="#152a46" font-size="23" font-weight="normal" text-anchor="middle">Intermediate</text>
+<path d="M612 269h40m-10 -9l10 9 -10 9" stroke="#667c9f" stroke-width="3" fill="none"/>
+<circle cx="785" cy="269" r="122" fill="#f2f7ff" stroke="#90acda" stroke-width="2"/>
+<circle cx="799.62" cy="273.52" r="6.4" fill="#ef835d"/>
+<circle cx="764.32" cy="278.77" r="6.4" fill="#2965bb"/>
+<circle cx="795.93" cy="242.21" r="6.4" fill="#2965bb"/>
+<circle cx="796.85" cy="301.07" r="6.4" fill="#ef835d"/>
+<circle cx="750.4" cy="251.2" r="6.4" fill="#2965bb"/>
+<circle cx="826.72" cy="257.61" r="6.4" fill="#2965bb"/>
+<circle cx="759.77" cy="309.01" r="6.4" fill="#ef835d"/>
+<circle cx="775.9" cy="218.71" r="6.4" fill="#2965bb"/>
+<circle cx="828.55" cy="302.12" r="6.4" fill="#2965bb"/>
+<circle cx="727.08" cy="274.31" r="6.4" fill="#ef835d"/>
+<circle cx="826.34" cy="223.51" r="6.4" fill="#2965bb"/>
+<circle cx="785.25" cy="333.65" r="6.4" fill="#2965bb"/>
+<circle cx="739.06" cy="219.24" r="6.4" fill="#ef835d"/>
+<circle cx="855.45" cy="274.9" r="6.4" fill="#2965bb"/>
+<circle cx="726.78" cy="314.0" r="6.4" fill="#2965bb"/>
+<circle cx="798.01" cy="193.72" r="6.4" fill="#ef835d"/>
+<circle cx="827.73" cy="335.6" r="6.4" fill="#2965bb"/>
+<circle cx="705.93" cy="248.08" r="6.4" fill="#2965bb"/>
+<circle cx="859.75" cy="229.8" r="6.4" fill="#ef835d"/>
+<circle cx="755.5" cy="350.79" r="6.4" fill="#2965bb"/>
+<circle cx="750.55" cy="186.46" r="6.4" fill="#2965bb"/>
+<circle cx="868.38" cy="307.62" r="6.4" fill="#ef835d"/>
+<circle cx="695.14" cy="297.57" r="6.4" fill="#2965bb"/>
+<circle cx="833.13" cy="185.19" r="6.4" fill="#2965bb"/>
+<circle cx="806.63" cy="365.57" r="6.4" fill="#ef835d"/>
+<circle cx="701.95" cy="211.1" r="6.4" fill="#2965bb"/>
+<circle cx="887.57" cy="255.3" r="6.4" fill="#2965bb"/>
+<circle cx="717.21" cy="350.08" r="6.4" fill="#ef835d"/>
+<circle cx="780.12" cy="161.25" r="6.4" fill="#2965bb"/>
+<circle cx="862.9" cy="346.66" r="6.4" fill="#2965bb"/>
+<text x="785" y="439" fill="#152a46" font-size="23" font-weight="normal" text-anchor="middle">Dispersed</text>
+</svg>

@@ -1,0 +1,3 @@
+请为当前桌面客户端安装 BioSeeki Draw。从 https://github.com/zjuphD/BioSeeki-Draw/releases/latest 下载唯一的 *-install.zip 和 SHA256SUMS，校验后解压并阅读 INSTALL.md。
+用本机 Python 3.12 运行 install.py 自动识别系统和客户端，先预览，再加 --install 仅配置当前客户端。若识别不明确，用 --client codex、dsh 或 workbuddy 明确指定，仍不确定再问我。保留原配置和图稿。WorkBuddy 使用当前用户登录自启。
+不要使用管理员权限，不上传我的文件，不配置云端 API。报告自检和备份位置，重启客户端后用 draw_open(demo=true) 核对右栏、语言切换和 PPTX 导出。

@@ -1,0 +1,4 @@
+Cell_su7 native geometry and PPTX export components
+Copyright (c) 2026 yrui-cmd. MIT License; see LICENSE.
+Pinned upstream commit: 209ced088b4fa5056b01dbd15e6fe3df100d2364.
+Files in this directory are unmodified upstream source. BioSeeki orchestration and the local VTracer/OCR route live outside this directory. No paid API adapter, updater, watermark feature or cursor playback is bundled here.
